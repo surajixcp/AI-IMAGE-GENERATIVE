@@ -1,0 +1,7 @@
+- [x] Fix IIFE invocation by adding () at the end
+- [x] Fix map(number) to map(Number)
+- [x] Define baseSize variable (e.g., const baseSize = 512;)
+- [x] Fix MODEL_URL string template, remove extra 
+- [x] Fix Authorization header to use template literal properly
+- [x] Fix JSON.stringfy to JSON.stringify
+- [x] Fix querrySelector to querySelector
